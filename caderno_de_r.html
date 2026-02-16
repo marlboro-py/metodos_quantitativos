@@ -6,7 +6,6 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Lucas Ketzer dos Reis">
 
 <title>Caderno de R</title>
 <style>
@@ -87,12 +86,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <div class="quarto-title-meta">
 
-    <div>
-    <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-contents">
-             <p>Lucas Ketzer dos Reis </p>
-          </div>
-  </div>
     
   
     
@@ -997,7 +990,7 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <section id="encontre-no-yahoo-os-tickers-de-petrobras-a-mais-liquida-vale-friboi-bradesco-e-o-indice-bovespa-e-armazene-os-num-vetor-denominado-ativos." class="level3">
 <h3 class="anchored" data-anchor-id="encontre-no-yahoo-os-tickers-de-petrobras-a-mais-liquida-vale-friboi-bradesco-e-o-indice-bovespa-e-armazene-os-num-vetor-denominado-ativos.">1) Encontre no Yahoo os tickers de Petrobras (a mais liquida), Vale, Friboi, Bradesco, e o indice Bovespa e armazene-os num vetor denominado “ativos”.</h3>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb87"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb87-1"><a href="#cb87-1" aria-hidden="true" tabindex="-1"></a>ativos <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"PETR4.SA"</span>, <span class="st">"VALE3.SA"</span>, <span class="st">"JBSS3.SA"</span>, <span class="st">"BBDC3.SA"</span>, <span class="st">"^BVSP"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb87"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb87-1"><a href="#cb87-1" aria-hidden="true" tabindex="-1"></a>ativos <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"PETR4.SA"</span>, <span class="st">"VALE3.SA"</span>, <span class="st">"BBDC3.SA"</span>, <span class="st">"^BVSP"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 </section>
 <section id="obtenha-os-precos-dos-ativos-do-exercicio-1-para-o-ultimo-ano." class="level3">
@@ -1325,7 +1318,7 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <h2 class="anchored" data-anchor-id="analise-da-carteira-escolhida">ANALISE DA CARTEIRA ESCOLHIDA</h2>
 <p>Comecamos escolhendo os tickers dos ativos no yahoofinance:</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb112"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb112-1"><a href="#cb112-1" aria-hidden="true" tabindex="-1"></a>ativos <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"ITUB4.SA"</span>, <span class="st">"WEGE3.SA"</span>, <span class="st">"PRIO3.SA"</span>, <span class="st">"EMBR3.SA"</span>, <span class="st">"ABCB4.SA"</span>, <span class="st">"AGRO3.SA"</span>, <span class="st">"SMTO3.SA"</span>, <span class="st">"^BVSP"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb112"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb112-1"><a href="#cb112-1" aria-hidden="true" tabindex="-1"></a>ativos <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"ITUB4.SA"</span>, <span class="st">"WEGE3.SA"</span>, <span class="st">"PRIO3.SA"</span>, <span class="st">"EMBJ3.SA"</span>, <span class="st">"ABCB4.SA"</span>, <span class="st">"AGRO3.SA"</span>, <span class="st">"SMTO3.SA"</span>, <span class="st">"^BVSP"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 <p>As empresas sao, respectivamente: - Itau: Empresa tradicional do setor bancario voltado para concessao de credito no varejo - Weg: Multinacional brasileira focada em fabricacao de motores, geradores, etc - PetroRio: Empresa focada na producao de petrolo e gas - Embraer: Multinacional da aviacao, com atuacao em aviacao comercial, agricola e defesa - Banco ABC do Brasil: Banco controlado pela Arab Banking Corporation, voltado para concessao de credito para empresas de medio e grande porte - BrasilAgro: Empresa do setor agricola que trabalha com aquisicao e estruturacao de terras para revenda ou para producao de alimentos - Sao Martinho SA: Empresa do setor de energia atraves da moagem da cana, produzindo, alem de energia em larga escala, produtos como etanol, etc</p>
 <p>Por fim, temos o indice IBOVESPA, para fins de comparacao. A ideia de estruturar a carteira dessa forma eh escolher empresas de setores com participacao expressiva na economia brasileira e que tenham resiliencia frente a instabilidades economicas, ao mesmo tempo que consigam aproveitar altas de booms de commodities.</p>
@@ -1404,7 +1397,7 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="caderno_de_r_files/chart_1.png" class="img-fluid figure-img"></p>
+<p><img src="caderno_de_r_files/chart_1.png" class="img-fluid figure-img" width="496"></p>
 </figure>
 </div>
 </div>
@@ -1428,14 +1421,14 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <pre><code># A tibble: 8 × 4
   name     outperforms_ibov total_months total_months_outperforming
   &lt;chr&gt;               &lt;dbl&gt;        &lt;int&gt;                      &lt;dbl&gt;
-1 ABCB4.SA               31           60                      0.517
-2 AGRO3.SA               29           60                      0.483
-3 EMBR3.SA               34           60                      0.567
-4 ITUB4.SA               35           60                      0.583
-5 PRIO3.SA               38           60                      0.633
-6 SMTO3.SA               33           60                      0.55 
-7 WEGE3.SA               33           60                      0.55 
-8 ^BVSP                   0           60                      0    </code></pre>
+1 ABCB4.SA                2            4                       0.5 
+2 AGRO3.SA                0            4                       0   
+3 EMBJ3.SA                1            4                       0.25
+4 ITUB4.SA                3            4                       0.75
+5 PRIO3.SA                3            4                       0.75
+6 SMTO3.SA                1            4                       0.25
+7 WEGE3.SA                2            4                       0.5 
+8 ^BVSP                   0            4                       0   </code></pre>
 </div>
 </div>
 <p>Vemos que todos os ativos superaram a performance do indice BOVESPA em 50% do periodo, com destaque para PetroRio, que superou a performance do indice em 63% do periodo.</p>
@@ -1488,7 +1481,7 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="caderno_de_r_files/hist_IBOV.png" class="img-fluid figure-img"></p>
+<p><img src="caderno_de_r_files/hist_IBOV.png" class="img-fluid figure-img" width="496"></p>
 </figure>
 </div>
 </div>
@@ -1496,7 +1489,7 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="caderno_de_r_files/hist_ABCB4.SA.png" class="img-fluid figure-img"></p>
+<p><img src="caderno_de_r_files/hist_ABCB4.SA.png" class="img-fluid figure-img" width="496"></p>
 </figure>
 </div>
 </div>
@@ -1504,7 +1497,7 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="caderno_de_r_files/hist_AGRO3.SA.png" class="img-fluid figure-img"></p>
+<p><img src="caderno_de_r_files/hist_AGRO3.SA.png" class="img-fluid figure-img" width="496"></p>
 </figure>
 </div>
 </div>
@@ -1512,7 +1505,7 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="caderno_de_r_files/hist_EMBR3.SA.png" class="img-fluid figure-img"></p>
+<p><img src="caderno_de_r_files/hist_EMBR3.SA.png" class="img-fluid figure-img" width="496"></p>
 </figure>
 </div>
 </div>
@@ -1520,7 +1513,7 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="caderno_de_r_files/hist_ITUB4.SA.png" class="img-fluid figure-img"></p>
+<p><img src="caderno_de_r_files/hist_ITUB4.SA.png" class="img-fluid figure-img" width="496"></p>
 </figure>
 </div>
 </div>
@@ -1528,7 +1521,7 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="caderno_de_r_files/hist_PRIO3.SA.png" class="img-fluid figure-img"></p>
+<p><img src="caderno_de_r_files/hist_PRIO3.SA.png" class="img-fluid figure-img" width="496"></p>
 </figure>
 </div>
 </div>
@@ -1536,7 +1529,7 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="caderno_de_r_files/hist_SMTO3.SA.png" class="img-fluid figure-img"></p>
+<p><img src="caderno_de_r_files/hist_SMTO3.SA.png" class="img-fluid figure-img" width="496"></p>
 </figure>
 </div>
 </div>
@@ -1544,7 +1537,7 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="caderno_de_r_files/hist_WEGE3.SA.png" class="img-fluid figure-img"></p>
+<p><img src="caderno_de_r_files/hist_WEGE3.SA.png" class="img-fluid figure-img" width="496"></p>
 </figure>
 </div>
 </div>
@@ -1592,14 +1585,14 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <pre><code># A tibble: 8 × 3
   asset    desvio_padrao media
   &lt;chr&gt;            &lt;dbl&gt; &lt;dbl&gt;
-1 ABCB4.SA          9.05 0.694
-2 AGRO3.SA         10.6  1.49 
-3 EMBR3.SA         14.7  1.05 
-4 ITUB4.SA          9.31 0.134
-5 PRIO3.SA         19.1  4.28 
-6 SMTO3.SA         12.9  1.13 
-7 WEGE3.SA         10.2  2.35 
-8 ^BVSP             7.32 0.294</code></pre>
+1 ABCB4.SA          5.13 5.50 
+2 AGRO3.SA          4.70 0.471
+3 EMBJ3.SA          6.70 1.80 
+4 ITUB4.SA          5.42 6.96 
+5 PRIO3.SA          8.37 9.44 
+6 SMTO3.SA          3.88 2.34 
+7 WEGE3.SA          3.94 7.01 
+8 ^BVSP             4.68 5.52 </code></pre>
 </div>
 </div>
 <p>Com base no que analisamos, podemos, por fim, atribuir os pesos dos ativos na carteira. Como Itau e Banco ABC possuem retornos mais consistentes (apesar de menores), iremos alocar 20% da posicao em cada um desses dois ativos - em seguida, iremos alocar 15% em WEG e PetroRio (retornos maiores apesar de mais volateis) e distribuiremos os 30% restantes igualmente em Sao Martinho SA, Brasil Agro e Embraer</p>
@@ -1637,8 +1630,8 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <pre><code># A tibble: 2 × 4
   asset_type outperforms_ibov total_months total_months_outperforming
   &lt;chr&gt;                 &lt;dbl&gt;        &lt;int&gt;                      &lt;dbl&gt;
-1 BENCHMARK                37           60                      0.617
-2 PORTFOLIO                37           60                      0.617</code></pre>
+1 BENCHMARK                 2            4                        0.5
+2 PORTFOLIO                 2            4                        0.5</code></pre>
 </div>
 </div>
 <p>A carteira performou melhor do que o IBOVESPA em 60% do periodo - agora, consolidando o retorno nos ultimos 5 anos:</p>
@@ -1650,8 +1643,8 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <pre><code># A tibble: 2 × 2
   asset_type returns
   &lt;chr&gt;        &lt;dbl&gt;
-1 BENCHMARK    0.176
-2 PORTFOLIO    0.916</code></pre>
+1 BENCHMARK    0.221
+2 PORTFOLIO    0.282</code></pre>
 </div>
 </div>
 <p>A carteira perfomou melhor do que o IBOVESPA no periodo. Por fim, adicionamos uma analise grafica:</p>
@@ -1706,7 +1699,7 @@ $ TIME_HOUR      &lt;dttm&gt; 2013-01-01 05:00:00, 2013-01-01 05:00:00, 2013-01-
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="caderno_de_r_files/chart_2.png" class="img-fluid figure-img"></p>
+<p><img src="caderno_de_r_files/chart_2.png" class="img-fluid figure-img" width="496"></p>
 </figure>
 </div>
 </div>

@@ -1,7 +1,6 @@
 ---
 title: "Caderno de R"
-author: "Lucas Ketzer dos Reis"
-format: docx
+format: html
 execute:
   warning: false
   message: false
@@ -521,7 +520,7 @@ O argumento direction define em que direcao os valores faltantes serao preenchid
 ## EXERCICIOS
 ### 1) Encontre no Yahoo os tickers de Petrobras (a mais liquida), Vale, Friboi, Bradesco, e o indice Bovespa e armazene-os num vetor denominado "ativos".
 ```{r}
-ativos <- c("PETR4.SA", "VALE3.SA", "JBSS3.SA", "BBDC3.SA", "^BVSP")
+ativos <- c("PETR4.SA", "VALE3.SA", "BBDC3.SA", "^BVSP")
 ```
 
 ### 2) Obtenha os precos dos ativos do exercicio 1 para o ultimo ano.
@@ -766,7 +765,7 @@ monthly_returns_w_weights %>%
 Comecamos escolhendo os tickers dos ativos no yahoofinance:
 
 ```{r}
-ativos <- c("ITUB4.SA", "WEGE3.SA", "PRIO3.SA", "EMBR3.SA", "ABCB4.SA", "AGRO3.SA", "SMTO3.SA", "^BVSP")
+ativos <- c("ITUB4.SA", "WEGE3.SA", "PRIO3.SA", "EMBJ3.SA", "ABCB4.SA", "AGRO3.SA", "SMTO3.SA", "^BVSP")
 ```
 
 As empresas sao, respectivamente: 

@@ -3,7 +3,7 @@ title: "ACOMPANHAMENTO DE CARTEIRA - XPTO INVESTIMENTOS"
 format: 
   dashboard:
     nav-buttons: [github]
-    github: https://github.com/Ketzer-code/metodos_quantitativos
+    github: https://github.com/marlboro-py/metodos_quantitativos
 logo: images/logo.png
 fig-width: 10
 fig-asp: 0.3
